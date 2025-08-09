@@ -1,0 +1,2210 @@
+{
+    "prepositions": {
+        "beginner": [
+            {
+                "question": "What does 'فِي' mean in English?",
+                "answers": [
+                    "In / At",
+                    "On",
+                    "Under",
+                    "Between"
+                ],
+                "correct": 0,
+                "explanation": "'فِي' means 'in' or 'at'. Example: فِي الْبَيْتِ — in the house.",
+                "arabic": "فِي"
+            },
+            {
+                "question": "Choose the Saudi Arabic that means 'on' (as in 'on the table').",
+                "answers": [
+                    "على",
+                    "تَحْتْ",
+                    "جُوَّاً",
+                    "وَرَاءَ"
+                ],
+                "correct": 0,
+                "explanation": "'على' means 'on' or 'upon'. Example: على الطاولة — on the table.",
+                "arabic": "على"
+            },
+            {
+                "question": "What is the Saudi word for 'from' (origin)?",
+                "answers": [
+                    "من",
+                    "إلى",
+                    "مع",
+                    "بين"
+                ],
+                "correct": 0,
+                "explanation": "'مِنْ' means 'from'. Example: جِيت مِن البيت — I came from the house.",
+                "arabic": "مِنْ"
+            },
+            {
+                "question": "Which preposition means 'with' in Saudi dialect?",
+                "answers": [
+                    "على",
+                    "مع",
+                    "في",
+                    "بدون"
+                ],
+                "correct": 1,
+                "explanation": "'مع' means 'with'. Example: جاي معانا — he's coming with us.",
+                "arabic": "مع"
+            },
+            {
+                "question": "What does 'تَحْتْ' mean?",
+                "answers": [
+                    "Under / Below",
+                    "Above",
+                    "Between",
+                    "Inside"
+                ],
+                "correct": 0,
+                "explanation": "'تَحْتْ' means 'under' or 'below'. Example: التليفون تحت الطاولة.",
+                "arabic": "تَحْتْ"
+            },
+            {
+                "question": "'behind' in Saudi Arabic?",
+                "answers": [
+                    "قُدَّامْ",
+                    "وَرَا",
+                    "جَنْبْ",
+                    "فَوْقْ"
+                ],
+                "correct": 1,
+                "explanation": "'وَرَا' means 'behind' or 'in back of'. Example: وَرَا السَّيَّارَةِ (behind the car)",
+                "arabic": "وَرَا"
+            },
+            {
+                "question": "Sample beginner question 7 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 7 for prepositions.",
+                "arabic": "سؤال 7 من نوع beginner في prepositions"
+            },
+            {
+                "question": "Sample beginner question 8 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 8 for prepositions.",
+                "arabic": "سؤال 8 من نوع beginner في prepositions"
+            },
+            {
+                "question": "Sample beginner question 9 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 9 for prepositions.",
+                "arabic": "سؤال 9 من نوع beginner في prepositions"
+            },
+            {
+                "question": "Sample beginner question 10 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 10 for prepositions.",
+                "arabic": "سؤال 10 من نوع beginner في prepositions"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "Which word is used for 'next to' (beside) in Saudi colloquial?",
+                "answers": [
+                    "جَنْبْ",
+                    "بَيْنْ",
+                    "وَرَاءَ",
+                    "قُدّامْ"
+                ],
+                "correct": 0,
+                "explanation": "'جَنْبْ' means beside/next to. Example: الكرسي جنب الباب.",
+                "arabic": "جَنْبْ"
+            },
+            {
+                "question": "Pick the Saudi term meaning 'between'.",
+                "answers": [
+                    "بين",
+                    "فوق",
+                    "مع",
+                    "بدون"
+                ],
+                "correct": 0,
+                "explanation": "'بَيْنْ' means between. Example: الكتاب بين الكرسي والطاولة.",
+                "arabic": "بَيْنْ"
+            },
+            {
+                "question": "What does 'وَرَاءَ' usually mean in Saudi speech?",
+                "answers": [
+                    "Behind / In back of",
+                    "In front of",
+                    "Near",
+                    "Inside"
+                ],
+                "correct": 0,
+                "explanation": "'وَرَاءَ' is 'behind'. Example: السيارة ورا المنزل.",
+                "arabic": "وَرَاءَ"
+            },
+            {
+                "question": "How do Saudis commonly say 'in front of'?",
+                "answers": [
+                    "قدّام",
+                    "وَرَاءَ",
+                    "جَنْبْ",
+                    "فَوْقْ"
+                ],
+                "correct": 0,
+                "explanation": "'قُدّامْ' means in front of. Example: قدّام المدرسة.",
+                "arabic": "قُدَّامْ"
+            },
+            {
+                "question": "Which preposition expresses 'near' or 'close to' in colloquial Saudi?",
+                "answers": [
+                    "قريب من",
+                    "بعيد عن",
+                    "بدون",
+                    "مع"
+                ],
+                "correct": 0,
+                "explanation": "'قريب من' literally 'close to'. Example: البيت قريب من السوق.",
+                "arabic": "قريب من"
+            },
+            {
+                "question": "Sample intermediate question 6 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 6 for prepositions.",
+                "arabic": "سؤال 6 من نوع intermediate في prepositions"
+            },
+            {
+                "question": "Sample intermediate question 7 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 7 for prepositions.",
+                "arabic": "سؤال 7 من نوع intermediate في prepositions"
+            },
+            {
+                "question": "Sample intermediate question 8 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 8 for prepositions.",
+                "arabic": "سؤال 8 من نوع intermediate في prepositions"
+            },
+            {
+                "question": "Sample intermediate question 9 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 9 for prepositions.",
+                "arabic": "سؤال 9 من نوع intermediate في prepositions"
+            },
+            {
+                "question": "Sample intermediate question 10 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 10 for prepositions.",
+                "arabic": "سؤال 10 من نوع intermediate في prepositions"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "What does 'بِالإِضَافَةِ إِلَى' mean in English?",
+                "answers": [
+                    "In addition to",
+                    "Instead of",
+                    "Because of",
+                    "Without"
+                ],
+                "correct": 0,
+                "explanation": "'بِالإِضَافَةِ إِلَى' is formal for 'in addition to'.",
+                "arabic": "بِالإِضَافَةِ إِلَى"
+            },
+            {
+                "question": "Which phrase means 'despite' or 'in spite of'?",
+                "answers": [
+                    "بالرغم من",
+                    "من",
+                    "على",
+                    "مع"
+                ],
+                "correct": 0,
+                "explanation": "'بالرغم من' = despite. Example: بالرغم من المطر، رحنا.",
+                "arabic": "بالرغم من"
+            },
+            {
+                "question": "Pick the Saudi usage meaning 'according to'.",
+                "answers": [
+                    "حسب",
+                    "من",
+                    "في",
+                    "عن"
+                ],
+                "correct": 0,
+                "explanation": "'حَسَبْ' is used colloquially to mean 'according to'.",
+                "arabic": "حَسَبْ"
+            },
+            {
+                "question": "What does 'عِوَضاً عَنْ' mean?",
+                "answers": [
+                    "Instead of",
+                    "Because of",
+                    "Along with",
+                    "Except for"
+                ],
+                "correct": 0,
+                "explanation": "'عِوَضاً عَنْ' is more formal for 'instead of'.",
+                "arabic": "عِوَضاً عَنْ"
+            },
+            {
+                "question": "Which preposition means 'through/during' in Saudi usage 'خِلالْ'?",
+                "answers": [
+                    "During / Through",
+                    "Until",
+                    "Because",
+                    "Between"
+                ],
+                "correct": 0,
+                "explanation": "'خِلالْ' means during/through. Example: خلال الصيف.",
+                "arabic": "خِلالْ"
+            },
+            {
+                "question": "Sample advanced question 6 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample advanced question 6 for prepositions.",
+                "arabic": "سؤال 6 من نوع advanced في prepositions"
+            },
+            {
+                "question": "Sample advanced question 7 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 7 for prepositions.",
+                "arabic": "سؤال 7 من نوع advanced في prepositions"
+            },
+            {
+                "question": "Sample advanced question 8 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 8 for prepositions.",
+                "arabic": "سؤال 8 من نوع advanced في prepositions"
+            },
+            {
+                "question": "Sample advanced question 9 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 9 for prepositions.",
+                "arabic": "سؤال 9 من نوع advanced في prepositions"
+            },
+            {
+                "question": "Sample advanced question 10 for prepositions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 10 for prepositions.",
+                "arabic": "سؤال 10 من نوع advanced في prepositions"
+            }
+        ]
+    },
+    "verbs": {
+        "beginner": [
+            {
+                "question": "What does 'يِرُوحْ' mean in Saudi Arabic?",
+                "answers": [
+                    "He goes",
+                    "He comes",
+                    "He sits",
+                    "He eats"
+                ],
+                "correct": 0,
+                "explanation": "'يِرُوحْ' is the colloquial form for 'he goes'.",
+                "arabic": "يِرُوحْ"
+            },
+            {
+                "question": "How do you say 'I want' in Saudi colloquial?",
+                "answers": [
+                    "أبِي / أبي",
+                    "أحب",
+                    "أستطيع",
+                    "أعرف"
+                ],
+                "correct": 0,
+                "explanation": "'أَبِي' (or أبغى) is common for 'I want' in dialect.",
+                "arabic": "أَبِي"
+            },
+            {
+                "question": "What does 'يِجِي' mean?",
+                "answers": [
+                    "He comes",
+                    "He goes",
+                    "He sleeps",
+                    "He runs"
+                ],
+                "correct": 0,
+                "explanation": "'يِجِي' means 'he comes' (from 'يجي').",
+                "arabic": "يِجِي"
+            },
+            {
+                "question": "Choose the Saudi verb that means 'to eat' (I eat).",
+                "answers": [
+                    "آكِل/آكُل",
+                    "أشرب",
+                    "أنام",
+                    "ألعب"
+                ],
+                "correct": 0,
+                "explanation": "آكُل / آكِلْ is the dialectal 'I eat'.",
+                "arabic": "آكُلْ"
+            },
+            {
+                "question": "What does 'يِنَامْ' mean?",
+                "answers": [
+                    "He sleeps",
+                    "He wakes",
+                    "He works",
+                    "He studies"
+                ],
+                "correct": 0,
+                "explanation": "'يِنَامْ' = he sleeps.",
+                "arabic": "يِنَامْ"
+            },
+            {
+                "question": "Sample beginner question 6 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample beginner question 6 for verbs.",
+                "arabic": "سؤال 6 من نوع beginner في verbs"
+            },
+            {
+                "question": "Sample beginner question 7 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 7 for verbs.",
+                "arabic": "سؤال 7 من نوع beginner في verbs"
+            },
+            {
+                "question": "Sample beginner question 8 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample beginner question 8 for verbs.",
+                "arabic": "سؤال 8 من نوع beginner في verbs"
+            },
+            {
+                "question": "Sample beginner question 9 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 9 for verbs.",
+                "arabic": "سؤال 9 من نوع beginner في verbs"
+            },
+            {
+                "question": "Sample beginner question 10 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 10 for verbs.",
+                "arabic": "سؤال 10 من نوع beginner في verbs"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "In Saudi Arabic, what does 'يِشْتَغِلْ' mean?",
+                "answers": [
+                    "He works",
+                    "He plays",
+                    "He rests",
+                    "He cooks"
+                ],
+                "correct": 0,
+                "explanation": "'يِشْتَغِلْ' = he works (colloquial of يعمل).",
+                "arabic": "يِشْتَغِلْ"
+            },
+            {
+                "question": "Pick the meaning of 'يِشُوفْ'.",
+                "answers": [
+                    "He sees",
+                    "He hears",
+                    "He speaks",
+                    "He reads"
+                ],
+                "correct": 0,
+                "explanation": "'يِشُوفْ' = he sees (from شاف/يشوف).",
+                "arabic": "يِشُوفْ"
+            },
+            {
+                "question": "What does 'يِقْرَأْ' mean in colloquial speech?",
+                "answers": [
+                    "He reads",
+                    "He writes",
+                    "He listens",
+                    "He sleeps"
+                ],
+                "correct": 0,
+                "explanation": "'يِقْرَأْ' = he reads.",
+                "arabic": "يِقْرَأْ"
+            },
+            {
+                "question": "Which verb means 'to buy' in Saudi dialect 'يِشْتِرِي'?",
+                "answers": [
+                    "He buys",
+                    "He sells",
+                    "He borrows",
+                    "He gives"
+                ],
+                "correct": 0,
+                "explanation": "'يِشْتِرِي' = he buys.",
+                "arabic": "يِشْتِرِي"
+            },
+            {
+                "question": "Choose the meaning of 'يِقْدَرْ' in dialectal use.",
+                "answers": [
+                    "He can / he is able",
+                    "He must",
+                    "He forgets",
+                    "He loses"
+                ],
+                "correct": 0,
+                "explanation": "'يِقْدَرْ' = he can / is able to.",
+                "arabic": "يِقْدَرْ"
+            },
+            {
+                "question": "Sample intermediate question 6 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 6 for verbs.",
+                "arabic": "سؤال 6 من نوع intermediate في verbs"
+            },
+            {
+                "question": "Sample intermediate question 7 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 7 for verbs.",
+                "arabic": "سؤال 7 من نوع intermediate في verbs"
+            },
+            {
+                "question": "Sample intermediate question 8 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 8 for verbs.",
+                "arabic": "سؤال 8 من نوع intermediate في verbs"
+            },
+            {
+                "question": "Sample intermediate question 9 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample intermediate question 9 for verbs.",
+                "arabic": "سؤال 9 من نوع intermediate في verbs"
+            },
+            {
+                "question": "Sample intermediate question 10 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 10 for verbs.",
+                "arabic": "سؤال 10 من نوع intermediate في verbs"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "What does 'يِخَلِّصْ' mean in Saudi colloquial?",
+                "answers": [
+                    "He finishes / is done",
+                    "He starts",
+                    "He continues",
+                    "He returns"
+                ],
+                "correct": 0,
+                "explanation": "'يِخَلِّصْ' often means to finish or be done with something.",
+                "arabic": "يِخَلِّصْ"
+            },
+            {
+                "question": "Pick the meaning of 'يِسْتَشِيرْ'.",
+                "answers": [
+                    "He consults",
+                    "He controls",
+                    "He complains",
+                    "He prepares"
+                ],
+                "correct": 0,
+                "explanation": "'يِسْتَشِيرْ' = he consults (seeking advice).",
+                "arabic": "يِسْتَشِيرْ"
+            },
+            {
+                "question": "In Saudi use, what does 'يِتَفاوَضْ' mean?",
+                "answers": [
+                    "He negotiates",
+                    "He argues",
+                    "He sings",
+                    "He laughs"
+                ],
+                "correct": 0,
+                "explanation": "'يِتَفاوَضْ' = he negotiates (from تفاوض).",
+                "arabic": "يِتَفاوَضْ"
+            },
+            {
+                "question": "What is the colloquial meaning of 'يِقْتَرِحْ'?",
+                "answers": [
+                    "He suggests",
+                    "He forbids",
+                    "He hides",
+                    "He borrows"
+                ],
+                "correct": 0,
+                "explanation": "'يِقْتَرِحْ' = he suggests / proposes.",
+                "arabic": "يِقْتَرِحْ"
+            },
+            {
+                "question": "Choose the meaning of 'يِحاجِّي' in dialectal Saudi.",
+                "answers": [
+                    "He debates / argues a point",
+                    "He sings",
+                    "He cleans",
+                    "He buys"
+                ],
+                "correct": 0,
+                "explanation": "'يِحاجِّي' = he argues/discusses a point (حجى/يحاجي).",
+                "arabic": "يِحاجِّي"
+            },
+            {
+                "question": "Sample advanced question 6 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 6 for verbs.",
+                "arabic": "سؤال 6 من نوع advanced في verbs"
+            },
+            {
+                "question": "Sample advanced question 7 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 7 for verbs.",
+                "arabic": "سؤال 7 من نوع advanced في verbs"
+            },
+            {
+                "question": "Sample advanced question 8 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 8 for verbs.",
+                "arabic": "سؤال 8 من نوع advanced في verbs"
+            },
+            {
+                "question": "Sample advanced question 9 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 9 for verbs.",
+                "arabic": "سؤال 9 من نوع advanced في verbs"
+            },
+            {
+                "question": "Sample advanced question 10 for verbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 10 for verbs.",
+                "arabic": "سؤال 10 من نوع advanced في verbs"
+            }
+        ]
+    },
+    "adverbs": {
+        "beginner": [
+            {
+                "question": "What does 'الحين' mean in English?",
+                "answers": [
+                    "Now",
+                    "Yesterday",
+                    "Tomorrow",
+                    "Later"
+                ],
+                "correct": 0,
+                "explanation": "'الحين' is the common colloquial for 'now' in Gulf Saudi speech.",
+                "arabic": "الحين"
+            },
+            {
+                "question": "Choose the meaning of 'بكرة'.",
+                "answers": [
+                    "Tomorrow",
+                    "Now",
+                    "Yesterday",
+                    "Soon"
+                ],
+                "correct": 0,
+                "explanation": "'بكرة' = tomorrow (colloquial).",
+                "arabic": "بكرة"
+            },
+            {
+                "question": "What does 'أمس' mean?",
+                "answers": [
+                    "Yesterday",
+                    "Today",
+                    "Tomorrow",
+                    "Later"
+                ],
+                "correct": 0,
+                "explanation": "'أمس' = yesterday.",
+                "arabic": "أمس"
+            },
+            {
+                "question": "Which word means 'soon' in Saudi dialect 'بعد شوي'?",
+                "answers": [
+                    "Soon / in a bit",
+                    "Always",
+                    "Never",
+                    "Yesterday"
+                ],
+                "correct": 0,
+                "explanation": "'بعد شوي' = in a little while / soon.",
+                "arabic": "بعد شوي"
+            },
+            {
+                "question": "Pick the meaning of 'دايم'.",
+                "answers": [
+                    "Always / usually",
+                    "Rarely",
+                    "Never",
+                    "Sometimes"
+                ],
+                "correct": 0,
+                "explanation": "'دايم' is colloquial for 'always' (دائماً).",
+                "arabic": "دايم"
+            },
+            {
+                "question": "Sample beginner question 6 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 6 for adverbs.",
+                "arabic": "سؤال 6 من نوع beginner في adverbs"
+            },
+            {
+                "question": "Sample beginner question 7 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 7 for adverbs.",
+                "arabic": "سؤال 7 من نوع beginner في adverbs"
+            },
+            {
+                "question": "Sample beginner question 8 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 8 for adverbs.",
+                "arabic": "سؤال 8 من نوع beginner في adverbs"
+            },
+            {
+                "question": "Sample beginner question 9 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 9 for adverbs.",
+                "arabic": "سؤال 9 من نوع beginner في adverbs"
+            },
+            {
+                "question": "Sample beginner question 10 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample beginner question 10 for adverbs.",
+                "arabic": "سؤال 10 من نوع beginner في adverbs"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "What does 'أحيان' (أحياناً) mean?",
+                "answers": [
+                    "Sometimes",
+                    "Always",
+                    "Never",
+                    "Immediately"
+                ],
+                "correct": 0,
+                "explanation": "'أحيان' short for 'أحياناً' = sometimes.",
+                "arabic": "أحيان"
+            },
+            {
+                "question": "Choose the meaning of 'نادراً'.",
+                "answers": [
+                    "Rarely",
+                    "Often",
+                    "Now",
+                    "Soon"
+                ],
+                "correct": 0,
+                "explanation": "'نادراً' = rarely.",
+                "arabic": "نادراً"
+            },
+            {
+                "question": "What does 'غالباً' mean in English?",
+                "answers": [
+                    "Often / usually",
+                    "Never",
+                    "Sometimes",
+                    "Immediately"
+                ],
+                "correct": 0,
+                "explanation": "'غالباً' = often / usually.",
+                "arabic": "غالباً"
+            },
+            {
+                "question": "Pick the meaning of 'توّه' in Gulf dialect.",
+                "answers": [
+                    "Just now / a moment ago",
+                    "Tomorrow",
+                    "Always",
+                    "Yesterday"
+                ],
+                "correct": 0,
+                "explanation": "'توّه' = just now / a short moment ago.",
+                "arabic": "توّه"
+            },
+            {
+                "question": "What does 'أبداً' mean?",
+                "answers": [
+                    "Never",
+                    "Always",
+                    "Soon",
+                    "Often"
+                ],
+                "correct": 0,
+                "explanation": "'أبداً' = never.",
+                "arabic": "أبداً"
+            },
+            {
+                "question": "Sample intermediate question 6 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 6 for adverbs.",
+                "arabic": "سؤال 6 من نوع intermediate في adverbs"
+            },
+            {
+                "question": "Sample intermediate question 7 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 7 for adverbs.",
+                "arabic": "سؤال 7 من نوع intermediate في adverbs"
+            },
+            {
+                "question": "Sample intermediate question 8 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample intermediate question 8 for adverbs.",
+                "arabic": "سؤال 8 من نوع intermediate في adverbs"
+            },
+            {
+                "question": "Sample intermediate question 9 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample intermediate question 9 for adverbs.",
+                "arabic": "سؤال 9 من نوع intermediate في adverbs"
+            },
+            {
+                "question": "Sample intermediate question 10 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 10 for adverbs.",
+                "arabic": "سؤال 10 من نوع intermediate في adverbs"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "Which word best means 'gradually' in Arabic?",
+                "answers": [
+                    "بالتدريج",
+                    "فجأة",
+                    "على طول",
+                    "أبداً"
+                ],
+                "correct": 0,
+                "explanation": "'بِالتَدْرِيج' = gradually, over time.",
+                "arabic": "بالتدريج"
+            },
+            {
+                "question": "Pick the meaning of 'مؤخراً'.",
+                "answers": [
+                    "Recently",
+                    "Eventually",
+                    "Immediately",
+                    "Forever"
+                ],
+                "correct": 0,
+                "explanation": "'مؤخراً' = recently.",
+                "arabic": "مؤخراً"
+            },
+            {
+                "question": "What does 'على طول' commonly mean in Saudi dialect?",
+                "answers": [
+                    "Immediately / straight away",
+                    "Slowly",
+                    "Sometimes",
+                    "Never"
+                ],
+                "correct": 0,
+                "explanation": "'على طول' = immediately / right away in colloquial use.",
+                "arabic": "على طول"
+            },
+            {
+                "question": "Choose the meaning of 'مؤقت'.",
+                "answers": [
+                    "Temporary",
+                    "Permanent",
+                    "Always",
+                    "Soon"
+                ],
+                "correct": 0,
+                "explanation": "'مؤقت' = temporary / provisional.",
+                "arabic": "مؤقت"
+            },
+            {
+                "question": "Which word means 'eventually' or 'in the end' in colloquial use?",
+                "answers": [
+                    "بالأخير",
+                    "بدون",
+                    "فوراً",
+                    "قريباً"
+                ],
+                "correct": 0,
+                "explanation": "'بالأخير' colloquial for 'in the end/eventually'.",
+                "arabic": "بالأخير"
+            },
+            {
+                "question": "Sample advanced question 6 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 6 for adverbs.",
+                "arabic": "سؤال 6 من نوع advanced في adverbs"
+            },
+            {
+                "question": "Sample advanced question 7 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 7 for adverbs.",
+                "arabic": "سؤال 7 من نوع advanced في adverbs"
+            },
+            {
+                "question": "Sample advanced question 8 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 8 for adverbs.",
+                "arabic": "سؤال 8 من نوع advanced في adverbs"
+            },
+            {
+                "question": "Sample advanced question 9 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 9 for adverbs.",
+                "arabic": "سؤال 9 من نوع advanced في adverbs"
+            },
+            {
+                "question": "Sample advanced question 10 for adverbs",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 10 for adverbs.",
+                "arabic": "سؤال 10 من نوع advanced في adverbs"
+            }
+        ]
+    },
+    "conjunctions": {
+        "beginner": [
+            {
+                "question": "Which particle means 'and' in Arabic?",
+                "answers": [
+                    "أو",
+                    "و",
+                    "لكن",
+                    "ثم"
+                ],
+                "correct": 1,
+                "explanation": "'و' is the conjunction 'and'.",
+                "arabic": "و"
+            },
+            {
+                "question": "What is the Saudi colloquial for 'or'?",
+                "answers": [
+                    "أو",
+                    "و",
+                    "لكن",
+                    "ثم"
+                ],
+                "correct": 0,
+                "explanation": "'أو' = or.",
+                "arabic": "أو"
+            },
+            {
+                "question": "Pick the meaning of 'لكن'.",
+                "answers": [
+                    "But",
+                    "And",
+                    "Or",
+                    "Then"
+                ],
+                "correct": 0,
+                "explanation": "'لكن' = but / however.",
+                "arabic": "لكن"
+            },
+            {
+                "question": "What does 'ثم' usually mean?",
+                "answers": [
+                    "Then / afterwards",
+                    "Because",
+                    "But",
+                    "Or"
+                ],
+                "correct": 0,
+                "explanation": "'ثم' = then (more formal/standard).",
+                "arabic": "ثم"
+            },
+            {
+                "question": "Which colloquial word means 'because' (reason)?",
+                "answers": [
+                    "عشان",
+                    "لكن",
+                    "و",
+                    "أو"
+                ],
+                "correct": 0,
+                "explanation": "'عشان' = because / so (colloquial).",
+                "arabic": "عشان"
+            },
+            {
+                "question": "Sample beginner question 6 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 6 for conjunctions.",
+                "arabic": "سؤال 6 من نوع beginner في conjunctions"
+            },
+            {
+                "question": "Sample beginner question 7 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 7 for conjunctions.",
+                "arabic": "سؤال 7 من نوع beginner في conjunctions"
+            },
+            {
+                "question": "Sample beginner question 8 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 8 for conjunctions.",
+                "arabic": "سؤال 8 من نوع beginner في conjunctions"
+            },
+            {
+                "question": "Sample beginner question 9 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 9 for conjunctions.",
+                "arabic": "سؤال 9 من نوع beginner في conjunctions"
+            },
+            {
+                "question": "Sample beginner question 10 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 10 for conjunctions.",
+                "arabic": "سؤال 10 من نوع beginner في conjunctions"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "What does 'مع ذلك' translate to in English?",
+                "answers": [
+                    "However / nevertheless",
+                    "And",
+                    "Or",
+                    "Because"
+                ],
+                "correct": 0,
+                "explanation": "'مع ذلك' = nevertheless / however.",
+                "arabic": "مع ذلك"
+            },
+            {
+                "question": "Choose the meaning of 'عشان كذا'.",
+                "answers": [
+                    "Therefore / so",
+                    "But",
+                    "Or",
+                    "Although"
+                ],
+                "correct": 0,
+                "explanation": "'عشان كذا' = that's why / therefore.",
+                "arabic": "عشان كذا"
+            },
+            {
+                "question": "Pick the conjunction equivalent to 'although'.",
+                "answers": [
+                    "مع إن",
+                    "إذا",
+                    "حتى",
+                    "ثم"
+                ],
+                "correct": 0,
+                "explanation": "'مع إن' = although / even though.",
+                "arabic": "مع إن"
+            },
+            {
+                "question": "What does 'وإلا' commonly mean?",
+                "answers": [
+                    "Otherwise / or else",
+                    "And",
+                    "But",
+                    "So"
+                ],
+                "correct": 0,
+                "explanation": "'وإلا' = otherwise / or else.",
+                "arabic": "وإلا"
+            },
+            {
+                "question": "Which word can mean 'while' or 'whereas'?",
+                "answers": [
+                    "بينما",
+                    "ثم",
+                    "أو",
+                    "عشان"
+                ],
+                "correct": 0,
+                "explanation": "'بينما' = while / whereas.",
+                "arabic": "بينما"
+            },
+            {
+                "question": "Sample intermediate question 6 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 6 for conjunctions.",
+                "arabic": "سؤال 6 من نوع intermediate في conjunctions"
+            },
+            {
+                "question": "Sample intermediate question 7 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 7 for conjunctions.",
+                "arabic": "سؤال 7 من نوع intermediate في conjunctions"
+            },
+            {
+                "question": "Sample intermediate question 8 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 8 for conjunctions.",
+                "arabic": "سؤال 8 من نوع intermediate في conjunctions"
+            },
+            {
+                "question": "Sample intermediate question 9 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 9 for conjunctions.",
+                "arabic": "سؤال 9 من نوع intermediate في conjunctions"
+            },
+            {
+                "question": "Sample intermediate question 10 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 10 for conjunctions.",
+                "arabic": "سؤال 10 من نوع intermediate في conjunctions"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "Which phrase means 'provided that' in Arabic?",
+                "answers": [
+                    "بشرط",
+                    "إلا",
+                    "ثم",
+                    "عشان"
+                ],
+                "correct": 0,
+                "explanation": "'بِشَرْط' = provided that / on condition that.",
+                "arabic": "بشرط"
+            },
+            {
+                "question": "Pick the meaning of 'كأنّ'.",
+                "answers": [
+                    "As if",
+                    "Because",
+                    "And",
+                    "So"
+                ],
+                "correct": 0,
+                "explanation": "'كأنّ' = as if / as though (formal but used in dialect).",
+                "arabic": "كأنّ"
+            },
+            {
+                "question": "Which Arabic phrase means 'as long as' (condition) in formal and Saudi usage?",
+                "answers": [
+                    "طالما",
+                    "حتى",
+                    "لأن",
+                    "إلا"
+                ],
+                "correct": 0,
+                "explanation": "'طالما' means 'as long as' or 'provided that'. Example: طالما أنت هنا، نحن بخير.",
+                "arabic": "طَالَمَا"
+            },
+            {
+                "question": "Choose the meaning of 'في حال' in context.",
+                "answers": [
+                    "In case",
+                    "Because",
+                    "Until",
+                    "While"
+                ],
+                "correct": 0,
+                "explanation": "'في حال' = in case / if.",
+                "arabic": "في حال"
+            },
+            {
+                "question": "Pick the formal conjunction meaning 'whereas' or 'while' in contrastive sense.",
+                "answers": [
+                    "في حين",
+                    "ثم",
+                    "لكن",
+                    "حتى"
+                ],
+                "correct": 0,
+                "explanation": "'في حين' is used to contrast two statements, similar to 'whereas'.",
+                "arabic": "فِي حِين"
+            },
+            {
+                "question": "Sample advanced question 6 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 6 for conjunctions.",
+                "arabic": "سؤال 6 من نوع advanced في conjunctions"
+            },
+            {
+                "question": "Sample advanced question 7 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 7 for conjunctions.",
+                "arabic": "سؤال 7 من نوع advanced في conjunctions"
+            },
+            {
+                "question": "Sample advanced question 8 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 8 for conjunctions.",
+                "arabic": "سؤال 8 من نوع advanced في conjunctions"
+            },
+            {
+                "question": "Sample advanced question 9 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 9 for conjunctions.",
+                "arabic": "سؤال 9 من نوع advanced في conjunctions"
+            },
+            {
+                "question": "Sample advanced question 10 for conjunctions",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample advanced question 10 for conjunctions.",
+                "arabic": "سؤال 10 من نوع advanced في conjunctions"
+            }
+        ]
+    },
+    "greetings": {
+        "beginner": [
+            {
+                "question": "Which of these is a common Saudi greeting meaning 'hello' or 'hi'?",
+                "answers": [
+                    "مع السلامة",
+                    "هلا",
+                    "في أمان الله",
+                    "الله يسلمك"
+                ],
+                "correct": 1,
+                "explanation": "'هلا' (hala) is an informal 'hi/hello' used widely in Gulf dialects.",
+                "arabic": "هلا"
+            },
+            {
+                "question": "What is the standard greeting meaning 'peace be upon you'?",
+                "answers": [
+                    "مرحبا",
+                    "السلام عليكم",
+                    "هلا",
+                    "يا هلا"
+                ],
+                "correct": 1,
+                "explanation": "'السلام عليكم' is the formal Islamic greeting used across Arabic.",
+                "arabic": "السلام عليكم"
+            },
+            {
+                "question": "How do Saudis commonly say 'good morning'?",
+                "answers": [
+                    "مساء الخير",
+                    "صباح الخير",
+                    "هلا",
+                    "مع السلامة"
+                ],
+                "correct": 1,
+                "explanation": "'صباح الخير' = good morning.",
+                "arabic": "صباح الخير"
+            },
+            {
+                "question": "Choose the phrase meaning 'good evening'.",
+                "answers": [
+                    "صباح الخير",
+                    "هلا",
+                    "مساء الخير",
+                    "تفضل"
+                ],
+                "correct": 2,
+                "explanation": "'مساء الخير' = good evening.",
+                "arabic": "مساء الخير"
+            },
+            {
+                "question": "Which word is a warm 'welcome' in Saudi dialect?",
+                "answers": [
+                    "تفضل",
+                    "حيّاك",
+                    "مع السلامة",
+                    "أراك"
+                ],
+                "correct": 1,
+                "explanation": "'حيّاك' / 'حياك' is a friendly welcome (you are welcome).",
+                "arabic": "حيّاك"
+            },
+            {
+                "question": "Sample beginner question 6 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 6 for greetings.",
+                "arabic": "سؤال 6 من نوع beginner في greetings"
+            },
+            {
+                "question": "Sample beginner question 7 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 7 for greetings.",
+                "arabic": "سؤال 7 من نوع beginner في greetings"
+            },
+            {
+                "question": "Sample beginner question 8 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 8 for greetings.",
+                "arabic": "سؤال 8 من نوع beginner في greetings"
+            },
+            {
+                "question": "Sample beginner question 9 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 9 for greetings.",
+                "arabic": "سؤال 9 من نوع beginner في greetings"
+            },
+            {
+                "question": "Sample beginner question 10 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample beginner question 10 for greetings.",
+                "arabic": "سؤال 10 من نوع beginner في greetings"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "What does 'مع السلامة' mean in English?",
+                "answers": [
+                    "Welcome",
+                    "Goodbye",
+                    "Hello",
+                    "See you soon"
+                ],
+                "correct": 1,
+                "explanation": "'مع السلامة' = goodbye / go with peace.",
+                "arabic": "مع السلامة"
+            },
+            {
+                "question": "How would someone say 'see you later' colloquially?",
+                "answers": [
+                    "أشوفك بعدين",
+                    "هلا",
+                    "مع السلامة",
+                    "تفضل"
+                ],
+                "correct": 0,
+                "explanation": "'أشوفك بعدين' = I'll see you later.",
+                "arabic": "أشوفك بعدين"
+            },
+            {
+                "question": "Pick the phrase meaning 'long time no see'.",
+                "answers": [
+                    "من زمان ما شفتك",
+                    "هلا",
+                    "صباح الخير",
+                    "تفضل"
+                ],
+                "correct": 0,
+                "explanation": "'من زمان ما شفتك' expresses you haven't seen someone in a long time.",
+                "arabic": "من زمان ما شفتك"
+            },
+            {
+                "question": "Which greeting asks 'How are you?' in Gulf dialect 'شلونك'?",
+                "answers": [
+                    "How are you?",
+                    "Goodbye",
+                    "Welcome",
+                    "Thanks"
+                ],
+                "correct": 0,
+                "explanation": "'شلونك' is used in many Gulf dialects to ask 'How are you?'.",
+                "arabic": "شلونك"
+            },
+            {
+                "question": "Choose a common casual reply meaning 'I'm fine'.",
+                "answers": [
+                    "أنا بخير",
+                    "مع السلامة",
+                    "هلا",
+                    "تفضل"
+                ],
+                "correct": 0,
+                "explanation": "'أنا بخير' = I'm fine.",
+                "arabic": "أنا بخير"
+            },
+            {
+                "question": "Sample intermediate question 6 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 6 for greetings.",
+                "arabic": "سؤال 6 من نوع intermediate في greetings"
+            },
+            {
+                "question": "Sample intermediate question 7 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 7 for greetings.",
+                "arabic": "سؤال 7 من نوع intermediate في greetings"
+            },
+            {
+                "question": "Sample intermediate question 8 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 8 for greetings.",
+                "arabic": "سؤال 8 من نوع intermediate في greetings"
+            },
+            {
+                "question": "Sample intermediate question 9 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 9 for greetings.",
+                "arabic": "سؤال 9 من نوع intermediate في greetings"
+            },
+            {
+                "question": "Sample intermediate question 10 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample intermediate question 10 for greetings.",
+                "arabic": "سؤال 10 من نوع intermediate في greetings"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "What does 'تشرفنا' mean when meeting someone?",
+                "answers": [
+                    "It's an honor / nice to meet you",
+                    "Goodbye",
+                    "Welcome",
+                    "Be safe"
+                ],
+                "correct": 0,
+                "explanation": "'تشرفنا' used when meeting someone formally: 'we're honored'.",
+                "arabic": "تشرفنا"
+            },
+            {
+                "question": "Pick the meaning of 'أهلاً وسهلاً'.",
+                "answers": [
+                    "Welcome (very cordial)",
+                    "Hello",
+                    "Good night",
+                    "Farewell"
+                ],
+                "correct": 0,
+                "explanation": "'أهلاً وسهلاً' is a warm formal welcome.",
+                "arabic": "أهلاً وسهلاً"
+            },
+            {
+                "question": "Which phrase means 'May God protect you' as a polite wish?",
+                "answers": [
+                    "الله يسلمك",
+                    "مع السلامة",
+                    "هلا",
+                    "حيّاك"
+                ],
+                "correct": 0,
+                "explanation": "'الله يسلمك' is used as a polite response/wish meaning God protect you.",
+                "arabic": "الله يسلمك"
+            },
+            {
+                "question": "What does 'نوّرت' (from نوّرت المكان) mean?",
+                "answers": [
+                    "You brightened the place / welcome (you lit it up)",
+                    "Good night",
+                    "Good morning",
+                    "Goodbye"
+                ],
+                "correct": 0,
+                "explanation": "'نوّرت' literally 'you lit (it)', colloquial to welcome someone: you brightened the place.",
+                "arabic": "نوّرت"
+            },
+            {
+                "question": "Choose the Saudi word for 'congratulations'.",
+                "answers": [
+                    "مبروك",
+                    "هلا",
+                    "تفضل",
+                    "أراك"
+                ],
+                "correct": 0,
+                "explanation": "'مبروك' = congratulations.",
+                "arabic": "مبروك"
+            },
+            {
+                "question": "Sample advanced question 6 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 6 for greetings.",
+                "arabic": "سؤال 6 من نوع advanced في greetings"
+            },
+            {
+                "question": "Sample advanced question 7 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 7 for greetings.",
+                "arabic": "سؤال 7 من نوع advanced في greetings"
+            },
+            {
+                "question": "Sample advanced question 8 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 8 for greetings.",
+                "arabic": "سؤال 8 من نوع advanced في greetings"
+            },
+            {
+                "question": "Sample advanced question 9 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 9 for greetings.",
+                "arabic": "سؤال 9 من نوع advanced في greetings"
+            },
+            {
+                "question": "Sample advanced question 10 for greetings",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 10 for greetings.",
+                "arabic": "سؤال 10 من نوع advanced في greetings"
+            }
+        ]
+    },
+    "nouns": {
+        "beginner": [
+            {
+                "question": "What is the Saudi Arabic word for 'house'?",
+                "answers": [
+                    "بيت",
+                    "سيارة",
+                    "شارع",
+                    "باب"
+                ],
+                "correct": 0,
+                "explanation": "'بيت' = house.",
+                "arabic": "بيت"
+            },
+            {
+                "question": "Choose the Saudi term for 'car'.",
+                "answers": [
+                    "شارع",
+                    "سيارة",
+                    "باب",
+                    "كرسي"
+                ],
+                "correct": 1,
+                "explanation": "'سيارة' = car.",
+                "arabic": "سيارة"
+            },
+            {
+                "question": "Which word means 'door' in colloquial Saudi?",
+                "answers": [
+                    "شارع",
+                    "باب",
+                    "بيت",
+                    "نافذة"
+                ],
+                "correct": 1,
+                "explanation": "'باب' = door.",
+                "arabic": "باب"
+            },
+            {
+                "question": "Pick the meaning of 'شارع'.",
+                "answers": [
+                    "Street",
+                    "House",
+                    "Car",
+                    "Door"
+                ],
+                "correct": 0,
+                "explanation": "'شارع' = street.",
+                "arabic": "شارع"
+            },
+            {
+                "question": "What does 'كرسي' mean?",
+                "answers": [
+                    "Chair",
+                    "Table",
+                    "Window",
+                    "Roof"
+                ],
+                "correct": 0,
+                "explanation": "'كرسي' = chair.",
+                "arabic": "كرسي"
+            },
+            {
+                "question": "Sample beginner question 6 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample beginner question 6 for nouns.",
+                "arabic": "سؤال 6 من نوع beginner في nouns"
+            },
+            {
+                "question": "Sample beginner question 7 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample beginner question 7 for nouns.",
+                "arabic": "سؤال 7 من نوع beginner في nouns"
+            },
+            {
+                "question": "Sample beginner question 8 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 8 for nouns.",
+                "arabic": "سؤال 8 من نوع beginner في nouns"
+            },
+            {
+                "question": "Sample beginner question 9 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 9 for nouns.",
+                "arabic": "سؤال 9 من نوع beginner في nouns"
+            },
+            {
+                "question": "Sample beginner question 10 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample beginner question 10 for nouns.",
+                "arabic": "سؤال 10 من نوع beginner في nouns"
+            }
+        ],
+        "intermediate": [
+            {
+                "question": "What is 'شباك' in English?",
+                "answers": [
+                    "Window",
+                    "Desk",
+                    "Door",
+                    "Roof"
+                ],
+                "correct": 0,
+                "explanation": "'شباك' = window (colloquial).",
+                "arabic": "شباك"
+            },
+            {
+                "question": "Choose the meaning of 'مكتب'.",
+                "answers": [
+                    "Desk / office",
+                    "Chair",
+                    "Door",
+                    "Wall"
+                ],
+                "correct": 0,
+                "explanation": "'مكتب' can mean desk or office depending on context.",
+                "arabic": "مكتب"
+            },
+            {
+                "question": "What does 'سقف' mean?",
+                "answers": [
+                    "Roof / ceiling",
+                    "Floor",
+                    "Wall",
+                    "Window"
+                ],
+                "correct": 0,
+                "explanation": "'سقف' = roof or ceiling.",
+                "arabic": "سقف"
+            },
+            {
+                "question": "Pick the meaning of 'جدار'.",
+                "answers": [
+                    "Wall",
+                    "Window",
+                    "Floor",
+                    "Chandelier"
+                ],
+                "correct": 0,
+                "explanation": "'جدار' = wall.",
+                "arabic": "جدار"
+            },
+            {
+                "question": "What does 'أرض' commonly mean?",
+                "answers": [
+                    "Floor / ground",
+                    "Roof",
+                    "Chair",
+                    "Door"
+                ],
+                "correct": 0,
+                "explanation": "'أرض' = floor / ground.",
+                "arabic": "أرض"
+            },
+            {
+                "question": "Sample intermediate question 6 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample intermediate question 6 for nouns.",
+                "arabic": "سؤال 6 من نوع intermediate في nouns"
+            },
+            {
+                "question": "Sample intermediate question 7 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 7 for nouns.",
+                "arabic": "سؤال 7 من نوع intermediate في nouns"
+            },
+            {
+                "question": "Sample intermediate question 8 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample intermediate question 8 for nouns.",
+                "arabic": "سؤال 8 من نوع intermediate في nouns"
+            },
+            {
+                "question": "Sample intermediate question 9 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample intermediate question 9 for nouns.",
+                "arabic": "سؤال 9 من نوع intermediate في nouns"
+            },
+            {
+                "question": "Sample intermediate question 10 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample intermediate question 10 for nouns.",
+                "arabic": "سؤال 10 من نوع intermediate في nouns"
+            }
+        ],
+        "advanced": [
+            {
+                "question": "Which of these means 'ladder' in Saudi dialect?",
+                "answers": [
+                    "سلم",
+                    "ثريا",
+                    "مراية",
+                    "لمبة"
+                ],
+                "correct": 0,
+                "explanation": "'سلم' = ladder (also used in MSA).",
+                "arabic": "سلم"
+            },
+            {
+                "question": "What does 'ثريا' refer to in a house?",
+                "answers": [
+                    "Chandelier",
+                    "Ladder",
+                    "Window",
+                    "Table"
+                ],
+                "correct": 0,
+                "explanation": "'ثريا' is a chandelier / ornate hanging light.",
+                "arabic": "ثريا"
+            },
+            {
+                "question": "Choose the meaning of 'مراية'.",
+                "answers": [
+                    "Mirror",
+                    "Lamp",
+                    "Chandelier",
+                    "Table"
+                ],
+                "correct": 0,
+                "explanation": "'مراية' = mirror (colloquial for مرآة).",
+                "arabic": "مراية"
+            },
+            {
+                "question": "What is 'لمبة' in English?",
+                "answers": [
+                    "Lamp / bulb",
+                    "Mirror",
+                    "Chandelier",
+                    "Chair"
+                ],
+                "correct": 0,
+                "explanation": "'لمبة' = lamp / light bulb.",
+                "arabic": "لمبة"
+            },
+            {
+                "question": "Pick the Saudi word for 'cupboard' or wardrobe.",
+                "answers": [
+                    "دولاب",
+                    "كرسي",
+                    "مكتب",
+                    "باب"
+                ],
+                "correct": 0,
+                "explanation": "'دولاب' = cupboard / wardrobe.",
+                "arabic": "دولاب"
+            },
+            {
+                "question": "Sample advanced question 6 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 6 for nouns.",
+                "arabic": "سؤال 6 من نوع advanced في nouns"
+            },
+            {
+                "question": "Sample advanced question 7 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 2,
+                "explanation": "This is an explanation for Sample advanced question 7 for nouns.",
+                "arabic": "سؤال 7 من نوع advanced في nouns"
+            },
+            {
+                "question": "Sample advanced question 8 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 0,
+                "explanation": "This is an explanation for Sample advanced question 8 for nouns.",
+                "arabic": "سؤال 8 من نوع advanced في nouns"
+            },
+            {
+                "question": "Sample advanced question 9 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 1,
+                "explanation": "This is an explanation for Sample advanced question 9 for nouns.",
+                "arabic": "سؤال 9 من نوع advanced في nouns"
+            },
+            {
+                "question": "Sample advanced question 10 for nouns",
+                "answers": [
+                    "Option 1",
+                    "Option 2",
+                    "Option 3",
+                    "Option 4"
+                ],
+                "correct": 3,
+                "explanation": "This is an explanation for Sample advanced question 10 for nouns.",
+                "arabic": "سؤال 10 من نوع advanced في nouns"
+            }
+        ]
+    }
+}
